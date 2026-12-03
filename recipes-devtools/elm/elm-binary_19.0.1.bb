@@ -15,7 +15,7 @@ SRC_URI[aarch64.sha256sum] = "25bad0f12b276a205960692ee4758375a36f2a65d87f5ef4fb
 
 inherit bin_package
 
-S = "${WORKDIR}"
+S = "${UNPACKDIR}"
 
 do_install:x86-64 () {
     install -D -m755 ${S}/binary-for-linux-64-bit ${D}${bindir}/elm
